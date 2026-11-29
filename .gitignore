@@ -1,0 +1,17 @@
+# Protect private local working data if users clone and run inside this repo
+**/inbox/*
+!**/inbox/.gitkeep
+**/accounts-readonly/*
+!**/accounts-readonly/.gitkeep
+**/briefs/*
+!**/briefs/.gitkeep
+**/drafts/*
+!**/drafts/.gitkeep
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
+.env
+*.local
