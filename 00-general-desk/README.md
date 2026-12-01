@@ -1,6 +1,6 @@
 # Part 0: General Knowledge Worker Command Desk (`00-general-desk`)
 
-Companion starter kit for [Using Google Antigravity as a Knowledge Worker Tool: Rules, Skills, Workspace, and Automations](https://medium.com/@johnod_88019/using-google-antigravity-as-a-knowledge-worker-tool-rules-skills-workspace-and-automations-0a75c428120d).
+Companion starter kit for [Using Google Antigravity as a Knowledge Worker Tool: Rules, Skills, Workspace, and Automations](https://medium.com/google-cloud/using-google-antigravity-as-a-knowledge-worker-tool-rules-skills-workspace-and-automations-0a75c428120d) (Medium — Google Cloud).
 
 ![Google Antigravity for Knowledge Work workflow diagram](assets/hero.png)
 

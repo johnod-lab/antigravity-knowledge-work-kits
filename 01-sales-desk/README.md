@@ -1,6 +1,6 @@
 # Part 1: Sales Command Desk (`01-sales-desk`)
 
-Companion starter kit for **Part 1** of the *Google Antigravity at Work* series: **Google Antigravity for Sales Teams: Account Prep, Deal Reviews, and Pipeline Hygiene Without CRM Busywork**.
+Companion starter kit for **Part 1** of the *Google Antigravity at Work* series: [Google Antigravity for Sales Teams: Account Prep, Deal Reviews, and Pipeline Hygiene](https://medium.com/google-cloud/google-antigravity-for-sales-teams-account-prep-deal-reviews-and-pipeline-hygiene-483a5997a1db) (Medium — Google Cloud).
 
 ![Google Antigravity for Sales Teams workflow diagram](assets/hero.png)
 

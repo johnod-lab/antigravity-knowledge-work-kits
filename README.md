@@ -10,8 +10,8 @@ Designed for **non-technical knowledge workers** (Sales, Marketing, Finance, Cus
 
 | Part | Role / Focus | Starter Folder | Companion Medium Playbook | Status |
 | :--- | :--- | :--- | :--- | :--- |
-| **Part 0** | **General Knowledge Work (Anchor)** | [`00-general-desk/`](00-general-desk/) | [Using Google Antigravity as a Knowledge Worker Tool: Rules, Skills, Workspace, and Automations](https://medium.com/@johnod_88019/using-google-antigravity-as-a-knowledge-worker-tool-rules-skills-workspace-and-automations-0a75c428120d) | Available |
-| **Part 1** | **Sales & Account Executives** | [`01-sales-desk/`](01-sales-desk/) | *Google Antigravity for Sales Teams: Account Prep, Deal Reviews, and Pipeline Hygiene Without CRM Busywork* | Drafted (Publishing Next) |
+| **Part 0** | **General Knowledge Work (Anchor)** | [`00-general-desk/`](00-general-desk/) | [Using Google Antigravity as a Knowledge Worker Tool: Rules, Skills, Workspace, and Automations](https://medium.com/google-cloud/using-google-antigravity-as-a-knowledge-worker-tool-rules-skills-workspace-and-automations-0a75c428120d) | Published |
+| **Part 1** | **Sales & Account Executives** | [`01-sales-desk/`](01-sales-desk/) | [Google Antigravity for Sales Teams: Account Prep, Deal Reviews, and Pipeline Hygiene](https://medium.com/google-cloud/google-antigravity-for-sales-teams-account-prep-deal-reviews-and-pipeline-hygiene-483a5997a1db) | Published |
 | **Part 2** | **Marketing & Content Operations** | `02-marketing-ops/` | *Campaign Briefs, Competitive Tracking, and Brand-Safe Content Ops* | Planned |
 | **Part 3** | **Finance & FP&A** | `03-finance-desk/` | *Variance Narratives, Vendor Audits, and Close-Week Readiness* | Planned |
 | **Part 4** | **Customer Success & AM** | `04-cs-portfolio/` | *QBR Packs, Renewal Risk Radars, and Escalation Briefs* | Planned |
