@@ -7,6 +7,22 @@
 !**/briefs/.gitkeep
 **/drafts/*
 !**/drafts/.gitkeep
+**/brand-kit-readonly/*
+!**/brand-kit-readonly/.gitkeep
+!**/brand-kit-readonly/voice-and-claims.template.md
+!**/brand-kit-readonly/logos/
+**/brand-kit-readonly/logos/*
+!**/brand-kit-readonly/logos/.gitkeep
+**/research-inbox/*
+!**/research-inbox/.gitkeep
+**/campaigns/*
+!**/campaigns/.gitkeep
+**/exports-readonly/*
+!**/exports-readonly/.gitkeep
+**/contracts-readonly/*
+!**/contracts-readonly/.gitkeep
+**/close-packs/*
+!**/close-packs/.gitkeep
 
 # OS & editor junk
 .DS_Store
