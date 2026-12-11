@@ -1,6 +1,6 @@
 # Part 3: Finance & FP&A Command Desk (`03-finance-desk`)
 
-Companion starter kit for **Part 3** of the *Google Antigravity at Work* series: *Google Antigravity for Finance & FP&A: Variance Narratives, Vendor Audits, and Close-Week Readiness* *(Drafted — Medium link pending publication)*.
+Companion starter kit for **Part 3** of the *Google Antigravity at Work* series: [Google Antigravity for Finance & FP&A: Variance Narratives, Vendor Audits, and Close-Week Readiness](https://medium.com/google-cloud/google-antigravity-for-finance-fp-a-variance-narratives-vendor-audits-and-close-week-readiness-f3f1516db84c).
 
 ![Google Antigravity for Finance and FP&A workflow diagram](assets/hero.png)
 
